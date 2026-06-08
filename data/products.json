@@ -1,0 +1,947 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 14",
+    "price": 80000,
+    "discount": 20,
+    "category": "phone",
+    "brand": "Apple",
+    "image": "/images/Phone1.jpg",
+    "description": "The Apple iPhone 14 features a powerful A15 Bionic chip, a stunning Super Retina XDR display, and an advanced dual-camera system for high-quality photos and videos. It offers improved battery life, enhanced safety features like Crash Detection, and seamless performance with iOS, making it ideal for everyday use and premium smartphone experience.",
+    "tags": ["mobile", "apple", "ios", "smartphone"],
+    "specs": {
+      "Display": "6.1 inch Super Retina XDR",
+      "Processor": "A15 Bionic",
+      "Camera": "12MP + 12MP Dual",
+      "Battery": "3279 mAh",
+      "OS": "iOS",
+      "Storage": "128GB"
+    }
+  },
+  {
+    "id": 2,
+    "name": "iPhone 13",
+    "price": 70000,
+    "discount": 15,
+    "category": "phone",
+    "brand": "Apple",
+    "image": "/images/Phone2.jpg",
+    "description": "The iPhone 13 comes with the A15 Bionic chip, delivering fast performance and efficient power usage. It features a bright Super Retina XDR display, cinematic mode for video recording, and a reliable battery that lasts all day. A great choice for users seeking performance and reliability.",
+    "tags": ["mobile", "apple", "ios"],
+    "specs": {
+      "Display": "6.1 inch Super Retina XDR",
+      "Processor": "A15 Bionic",
+      "Camera": "12MP Dual",
+      "Battery": "3240 mAh",
+      "OS": "iOS",
+      "Storage": "128GB"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Galaxy S23",
+    "price": 75000,
+    "discount": 10,
+    "category": "phone",
+    "brand": "Samsung",
+    "image": "/images/Phone3.png",
+    "description": "Samsung Galaxy S23 offers flagship-level performance with a powerful Snapdragon processor, a dynamic AMOLED display, and a professional-grade camera system. It delivers smooth multitasking, excellent gaming performance, and premium build quality.",
+    "tags": ["mobile", "samsung", "android", "smartphone"],
+    "specs": {
+      "Display": "6.1 inch AMOLED",
+      "Processor": "Snapdragon 8 Gen 2",
+      "Camera": "50MP + 12MP + 10MP",
+      "Battery": "3900 mAh",
+      "OS": "Android",
+      "Storage": "256GB"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Galaxy A54",
+    "price": 35000,
+    "discount": 5,
+    "category": "phone",
+    "brand": "Samsung",
+    "image": "/images/Phone4.png",
+    "description": "The Samsung Galaxy A54 is a mid-range smartphone with a vibrant display, solid performance, and a versatile camera setup. It offers long battery life, smooth UI experience, and great value for users looking for a balanced device.",
+    "tags": ["mobile", "samsung", "android"],
+    "specs": {
+      "Display": "6.4 inch AMOLED",
+      "Processor": "Exynos 1380",
+      "Camera": "50MP + 12MP + 5MP",
+      "Battery": "5000 mAh",
+      "OS": "Android",
+      "Storage": "128GB"
+    }
+  },
+  {
+    "id": 5,
+    "name": "OnePlus 11",
+    "price": 60000,
+    "discount": 10,
+    "category": "phone",
+    "brand": "OnePlus",
+    "image": "/images/Phone5.png",
+    "description": "The OnePlus 11 delivers flagship performance with its powerful processor, smooth OxygenOS experience, and fast charging capabilities. It features a high-refresh-rate display and a premium camera system co-developed for stunning photography.",
+    "tags": ["mobile", "oneplus", "android"],
+    "specs": {
+      "Display": "6.7 inch AMOLED 120Hz",
+      "Processor": "Snapdragon 8 Gen 2",
+      "Camera": "50MP + 48MP + 32MP",
+      "Battery": "5000 mAh",
+      "OS": "Android",
+      "Storage": "256GB"
+    }
+  },
+  {
+    "id": 6,
+    "name": "OnePlus Nord CE3",
+    "price": 28000,
+    "discount": 5,
+    "category": "phone",
+    "brand": "OnePlus",
+    "image": "/images/Phone6.png",
+    "description": "OnePlus Nord CE3 is designed for everyday performance with a sleek design, fast charging, and a smooth user interface. It offers reliable performance for multitasking, gaming, and daily use at an affordable price.",
+    "tags": ["mobile", "oneplus", "android"],
+    "specs": {
+      "Display": "6.7 inch AMOLED",
+      "Processor": "Snapdragon 782G",
+      "Camera": "50MP + 8MP + 2MP",
+      "Battery": "5000 mAh",
+      "OS": "Android",
+      "Storage": "128GB"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Redmi Note 12",
+    "price": 18000,
+    "discount": 5,
+    "category": "phone",
+    "brand": "Xiaomi",
+    "image": "/images/Phone7.png",
+    "description": "Redmi Note 12 is a budget-friendly smartphone offering a large display, efficient performance, and long-lasting battery life. It is ideal for users who want great features at an affordable price.",
+    "tags": ["mobile", "xiaomi", "android"],
+    "specs": {
+      "Display": "6.67 inch AMOLED",
+      "Processor": "Snapdragon 4 Gen 1",
+      "Camera": "50MP + 8MP + 2MP",
+      "Battery": "5000 mAh",
+      "OS": "Android",
+      "Storage": "128GB"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Realme Narzo 60",
+    "price": 16000,
+    "discount": 5,
+    "category": "phone",
+    "brand": "Realme",
+    "image": "/images/Phone8.png",
+    "description": "Realme Narzo 60 features a stylish design, smooth performance, and decent camera capabilities. It is built for users looking for an affordable smartphone with modern features and good battery backup.",
+    "tags": ["mobile", "realme", "android"],
+    "specs": {
+      "Display": "6.43 inch AMOLED",
+      "Processor": "MediaTek Dimensity 6020",
+      "Camera": "64MP + 2MP",
+      "Battery": "5000 mAh",
+      "OS": "Android",
+      "Storage": "128GB"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Vivo V27",
+    "price": 32000,
+    "discount": 10,
+    "category": "phone",
+    "brand": "Vivo",
+    "image": "/images/Phone9.png",
+    "description": "Vivo V27 focuses on camera performance with advanced portrait features and a sleek design. It offers smooth performance, a vibrant display, and reliable battery life, making it ideal for photography lovers.",
+    "tags": ["mobile", "vivo", "android"],
+    "specs": {
+      "Display": "6.78 inch AMOLED",
+      "Processor": "MediaTek Dimensity 7200",
+      "Camera": "50MP + 8MP + 2MP",
+      "Battery": "4600 mAh",
+      "OS": "Android",
+      "Storage": "256GB"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Oppo Reno 10",
+    "price": 35000,
+    "discount": 5,
+    "category": "phone",
+    "brand": "Oppo",
+    "image": "/images/Phone10.png",
+    "description": "Oppo Reno 10 combines premium design with powerful camera capabilities and smooth performance. It features a bright display, fast charging, and optimized software for a seamless user experience.",
+    "tags": ["mobile", "oppo", "android"],
+    "specs": {
+      "Display": "6.7 inch AMOLED",
+      "Processor": "Snapdragon 778G",
+      "Camera": "64MP + 32MP + 8MP",
+      "Battery": "5000 mAh",
+      "OS": "Android",
+      "Storage": "256GB"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Dell Inspiron 15",
+    "price": 65000,
+    "discount": 10,
+    "category": "laptop",
+    "brand": "Dell",
+    "image": "/images/Lap/Laptop1.png",
+    "description": "Dell Inspiron 15 is a reliable everyday laptop designed for productivity and entertainment. It features a powerful processor, ample storage, and a large display, making it ideal for students, professionals, and casual users.",
+    "tags": ["laptop", "dell", "computer"],
+    "specs": {
+      "Display": "15.6 inch FHD",
+      "Processor": "Intel Core i5 12th Gen",
+      "RAM": "8GB",
+      "Storage": "512GB SSD",
+      "Graphics": "Intel Iris Xe",
+      "Battery": "6-8 hours"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Dell XPS 13",
+    "price": 120000,
+    "discount": 15,
+    "category": "laptop",
+    "brand": "Dell",
+    "image": "/images/Lap/Laptop2.png",
+    "description": "Dell XPS 13 is a premium ultrabook with a sleek design, ultra-thin bezels, and high performance. It offers a stunning display, lightweight build, and excellent battery life, making it perfect for professionals on the go.",
+    "tags": ["laptop", "dell", "ultrabook"],
+    "specs": {
+      "Display": "13.4 inch UHD+",
+      "Processor": "Intel Core i7 13th Gen",
+      "RAM": "16GB",
+      "Storage": "1TB SSD",
+      "Graphics": "Intel Iris Xe",
+      "Battery": "10-12 hours"
+    }
+  },
+  {
+    "id": 13,
+    "name": "HP Pavilion",
+    "price": 60000,
+    "discount": 10,
+    "category": "laptop",
+    "brand": "HP",
+    "image": "/images/Lap/Laptop3.png",
+    "description": "HP Pavilion is a versatile laptop that balances performance and affordability. It is suitable for work, multimedia, and light gaming, offering a smooth user experience with reliable hardware.",
+    "tags": ["laptop", "hp"],
+    "specs": {
+      "Display": "15.6 inch FHD",
+      "Processor": "Intel Core i5 12th Gen",
+      "RAM": "8GB",
+      "Storage": "512GB SSD",
+      "Graphics": "NVIDIA MX550",
+      "Battery": "6-7 hours"
+    }
+  },
+  {
+    "id": 14,
+    "name": "HP Spectre x360",
+    "price": 130000,
+    "discount": 15,
+    "category": "laptop",
+    "brand": "HP",
+    "image": "/images/Lap/Laptop4.png",
+    "description": "HP Spectre x360 is a premium convertible laptop with a 360-degree hinge and touchscreen display. It combines elegance with powerful performance, making it ideal for creative professionals and multitaskers.",
+    "tags": ["laptop", "hp", "premium"],
+    "specs": {
+      "Display": "13.5 inch OLED Touch",
+      "Processor": "Intel Core i7 13th Gen",
+      "RAM": "16GB",
+      "Storage": "1TB SSD",
+      "Graphics": "Intel Iris Xe",
+      "Battery": "10 hours"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Lenovo ThinkPad X1",
+    "price": 110000,
+    "discount": 15,
+    "category": "laptop",
+    "brand": "Lenovo",
+    "image": "/images/Lap/Laptop5.png",
+    "description": "Lenovo ThinkPad X1 is a business-class laptop known for its durability, performance, and iconic keyboard. It is designed for professionals who need reliability, security, and productivity on the go.",
+    "tags": ["laptop", "lenovo", "business"],
+    "specs": {
+      "Display": "14 inch FHD",
+      "Processor": "Intel Core i7 12th Gen",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Graphics": "Intel Iris Xe",
+      "Battery": "12 hours"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Lenovo IdeaPad Slim 5",
+    "price": 55000,
+    "discount": 10,
+    "category": "laptop",
+    "brand": "Lenovo",
+    "image": "/images/Lap/Laptop6.png",
+    "description": "Lenovo IdeaPad Slim 5 is a lightweight and portable laptop designed for everyday use. It offers smooth performance, long battery life, and a sleek design, making it perfect for students and professionals.",
+    "tags": ["laptop", "lenovo"],
+    "specs": {
+      "Display": "14 inch FHD",
+      "Processor": "AMD Ryzen 5 5500U",
+      "RAM": "8GB",
+      "Storage": "512GB SSD",
+      "Graphics": "Radeon Graphics",
+      "Battery": "8 hours"
+    }
+  },
+  {
+    "id": 17,
+    "name": "MacBook Air M1",
+    "price": 90000,
+    "discount": 10,
+    "category": "laptop",
+    "brand": "Apple",
+    "image": "/images/Lap/Laptop7.jpg",
+    "description": "MacBook Air M1 delivers exceptional performance and efficiency with Apple's M1 chip. It features a fanless design, Retina display, and long battery life, making it ideal for everyday tasks and professional work.",
+    "tags": ["laptop", "apple", "macbook"],
+    "specs": {
+      "Display": "13.3 inch Retina",
+      "Processor": "Apple M1",
+      "RAM": "8GB",
+      "Storage": "256GB SSD",
+      "Graphics": "Apple GPU",
+      "Battery": "15-18 hours"
+    }
+  },
+  {
+    "id": 18,
+    "name": "MacBook Pro M2",
+    "price": 150000,
+    "discount": 15,
+    "category": "laptop",
+    "brand": "Apple",
+    "image": "/images/Lap/Laptop8.png",
+    "description": "MacBook Pro M2 is a high-performance laptop designed for professionals. It offers powerful processing, stunning Retina display, advanced cooling, and long battery life, perfect for development, design, and video editing.",
+    "tags": ["laptop", "apple", "macbook"],
+    "specs": {
+      "Display": "13.3 inch Retina",
+      "Processor": "Apple M2",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Graphics": "Apple GPU",
+      "Battery": "18-20 hours"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Asus ROG Strix",
+    "price": 140000,
+    "discount": 15,
+    "category": "laptop",
+    "brand": "Asus",
+    "image": "/images/Lap/Laptop9.jpg",
+    "description": "Asus ROG Strix is a gaming laptop built for high performance and immersive gameplay. It features a powerful GPU, high refresh rate display, and advanced cooling system, making it ideal for gamers and creators.",
+    "tags": ["laptop", "asus", "gaming"],
+    "specs": {
+      "Display": "15.6 inch FHD 144Hz",
+      "Processor": "Intel Core i7 13th Gen",
+      "RAM": "16GB",
+      "Storage": "1TB SSD",
+      "Graphics": "NVIDIA RTX 4060",
+      "Battery": "5-6 hours"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Acer Aspire 7",
+    "price": 50000,
+    "discount": 10,
+    "category": "laptop",
+    "brand": "Acer",
+    "image": "/images/Lap/Laptop10.png",
+    "description": "Acer Aspire 7 is an affordable performance laptop suitable for multitasking, work, and light gaming. It offers a good balance of power, battery life, and value for money.",
+    "tags": ["laptop", "acer"],
+    "specs": {
+      "Display": "15.6 inch FHD",
+      "Processor": "AMD Ryzen 5 5500U",
+      "RAM": "8GB",
+      "Storage": "512GB SSD",
+      "Graphics": "NVIDIA GTX 1650",
+      "Battery": "6 hours"
+    }
+  },
+  {
+    "id": 21,
+    "name": "Apple Watch Series 8",
+    "price": 45000,
+    "discount": 20,
+    "category": "watch",
+    "brand": "Apple",
+    "image": "/images/watch/Watch1.png",
+    "description": "Apple Watch Series 8 is a premium smartwatch featuring advanced health tracking like ECG, blood oxygen monitoring, and temperature sensing. It offers a bright Retina display, seamless integration with iOS, and powerful performance, making it ideal for fitness enthusiasts and everyday users.",
+    "tags": ["watch", "smartwatch", "apple", "fitness"],
+    "specs": {
+      "Display": "1.9 inch Retina",
+      "Connectivity": "Bluetooth, GPS",
+      "Sensors": "ECG, SpO2, Temperature",
+      "Battery": "18 hours",
+      "Compatibility": "iOS",
+      "Water Resistance": "50m"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Apple Watch SE",
+    "price": 30000,
+    "discount": 10,
+    "category": "watch",
+    "brand": "Apple",
+    "image": "/images/watch/Watch2.webp",
+    "description": "Apple Watch SE delivers essential smartwatch features with great performance and affordability. It includes fitness tracking, heart rate monitoring, and smooth connectivity with Apple devices, making it a perfect entry-level smartwatch.",
+    "tags": ["watch", "smartwatch", "apple"],
+    "specs": {
+      "Display": "1.78 inch Retina",
+      "Connectivity": "Bluetooth, GPS",
+      "Sensors": "Heart Rate, Motion",
+      "Battery": "18 hours",
+      "Compatibility": "iOS",
+      "Water Resistance": "50m"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Samsung Galaxy Watch 5",
+    "price": 28000,
+    "discount": 15,
+    "category": "watch",
+    "brand": "Samsung",
+    "image": "/images/watch/Watch3.png",
+    "description": "Samsung Galaxy Watch 5 offers advanced fitness tracking, sleep monitoring, and health insights with a sleek design. It provides a smooth user experience with Wear OS and is ideal for Android users seeking a feature-rich smartwatch.",
+    "tags": ["watch", "smartwatch", "samsung"],
+    "specs": {
+      "Display": "1.4 inch AMOLED",
+      "Connectivity": "Bluetooth, GPS, WiFi",
+      "Sensors": "Heart Rate, SpO2, Sleep",
+      "Battery": "40 hours",
+      "Compatibility": "Android",
+      "Water Resistance": "50m"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Samsung Galaxy Watch 4",
+    "price": 22000,
+    "discount": 10,
+    "category": "watch",
+    "brand": "Samsung",
+    "image": "/images/watch/Watch4.png",
+    "description": "Samsung Galaxy Watch 4 combines style and functionality with its modern design and powerful health tracking features. It supports multiple workout modes, sleep tracking, and seamless connectivity with Android devices.",
+    "tags": ["watch", "smartwatch", "samsung"],
+    "specs": {
+      "Display": "1.4 inch AMOLED",
+      "Connectivity": "Bluetooth, GPS",
+      "Sensors": "Heart Rate, Body Composition",
+      "Battery": "40 hours",
+      "Compatibility": "Android",
+      "Water Resistance": "50m"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Noise ColorFit Pro 4",
+    "price": 4000,
+    "discount": 10,
+    "category": "watch",
+    "brand": "Noise",
+    "image": "/images/watch/Watch5.png",
+    "description": "Noise ColorFit Pro 4 is a budget-friendly smartwatch with a large display, multiple sports modes, and good battery life. It offers essential health tracking features and is perfect for everyday use.",
+    "tags": ["watch", "budget", "fitness"],
+    "specs": {
+      "Display": "1.78 inch LCD",
+      "Connectivity": "Bluetooth",
+      "Sensors": "Heart Rate, SpO2",
+      "Battery": "7 days",
+      "Compatibility": "Android, iOS",
+      "Water Resistance": "IP68"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Boat Xtend Smartwatch",
+    "price": 3000,
+    "discount": 5,
+    "category": "watch",
+    "brand": "Boat",
+    "image": "/images/watch/Watch6.png",
+    "description": "Boat Xtend Smartwatch offers Alexa voice support, fitness tracking, and a stylish design at an affordable price. It is ideal for users looking for smart features without spending too much.",
+    "tags": ["watch", "budget", "boat"],
+    "specs": {
+      "Display": "1.69 inch LCD",
+      "Connectivity": "Bluetooth",
+      "Sensors": "Heart Rate, SpO2",
+      "Battery": "7 days",
+      "Compatibility": "Android, iOS",
+      "Water Resistance": "IP68"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Fire-Boltt Ninja",
+    "price": 2500,
+    "discount": 5,
+    "category": "watch",
+    "brand": "Fire-Boltt",
+    "image": "/images/watch/Watch7.png",
+    "description": "Fire-Boltt Ninja is an entry-level smartwatch with essential features like step tracking, heart rate monitoring, and notifications. It is a great option for first-time smartwatch users.",
+    "tags": ["watch", "budget"],
+    "specs": {
+      "Display": "1.3 inch LCD",
+      "Connectivity": "Bluetooth",
+      "Sensors": "Heart Rate",
+      "Battery": "5 days",
+      "Compatibility": "Android, iOS",
+      "Water Resistance": "IP67"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Amazfit GTR 4",
+    "price": 15000,
+    "discount": 10,
+    "category": "watch",
+    "brand": "Amazfit",
+    "image": "/images/watch/Watch8.png",
+    "description": "Amazfit GTR 4 is a premium smartwatch known for its long battery life, accurate fitness tracking, and elegant design. It offers multiple sports modes and advanced health monitoring features.",
+    "tags": ["watch", "smartwatch", "fitness"],
+    "specs": {
+      "Display": "1.43 inch AMOLED",
+      "Connectivity": "Bluetooth, GPS",
+      "Sensors": "Heart Rate, SpO2, Stress",
+      "Battery": "14 days",
+      "Compatibility": "Android, iOS",
+      "Water Resistance": "50m"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Fastrack Reflex Vox",
+    "price": 5000,
+    "discount": 10,
+    "category": "watch",
+    "brand": "Fastrack",
+    "image": "/images/watch/Watch9.png",
+    "description": "Fastrack Reflex Vox is a trendy smartwatch with voice assistant support and fitness tracking features. It is designed for young users looking for style and functionality.",
+    "tags": ["watch", "smartwatch"],
+    "specs": {
+      "Display": "1.69 inch LCD",
+      "Connectivity": "Bluetooth",
+      "Sensors": "Heart Rate, SpO2",
+      "Battery": "10 days",
+      "Compatibility": "Android, iOS",
+      "Water Resistance": "IP68"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Realme Watch 3",
+    "price": 3500,
+    "discount": 5,
+    "category": "watch",
+    "brand": "Realme",
+    "image": "/images/watch/Watch10.png",
+    "description": "Realme Watch 3 offers a stylish design, clear display, and essential smart features like notifications and fitness tracking. It is a great budget smartwatch for daily use.",
+    "tags": ["watch", "budget", "realme"],
+    "specs": {
+      "Display": "1.8 inch LCD",
+      "Connectivity": "Bluetooth Calling",
+      "Sensors": "Heart Rate, SpO2",
+      "Battery": "7 days",
+      "Compatibility": "Android, iOS",
+      "Water Resistance": "IP68"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Sony WH-1000XM5",
+    "price": 30000,
+    "discount": 10,
+    "category": "headphone",
+    "brand": "Sony",
+    "image": "/images/headphones/HeadPhone1.png",
+    "description": "Sony WH-1000XM5 offers industry-leading active noise cancellation...",
+    "tags": ["headphone", "sony", "wireless", "anc"],
+    "specs": {
+      "Type": "Over-Ear Wireless",
+      "Noise Cancellation": "Active (ANC)",
+      "Battery": "30 hours",
+      "Connectivity": "Bluetooth 5.2",
+      "Charging": "USB-C Fast Charge",
+      "Weight": "250g"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Sony WH-1000XM4",
+    "price": 25000,
+    "discount": 10,
+    "category": "headphone",
+    "brand": "Sony",
+    "image": "/images/headphones/HeadPhone2.png",
+    "description": "Sony WH-1000XM4 delivers top-tier sound quality...",
+    "tags": ["headphone", "sony", "wireless"],
+    "specs": {
+      "Type": "Over-Ear Wireless",
+      "Noise Cancellation": "Active (ANC)",
+      "Battery": "30 hours",
+      "Connectivity": "Bluetooth 5.0",
+      "Charging": "USB-C",
+      "Weight": "254g"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Bose QC45",
+    "price": 28000,
+    "discount": 15,
+    "category": "headphone",
+    "brand": "Bose",
+    "image": "/images/headphones/HeadPhone3.png",
+    "description": "Bose QC45 is known for its superior comfort...",
+    "tags": ["headphone", "bose", "anc"],
+    "specs": {
+      "Type": "Over-Ear Wireless",
+      "Noise Cancellation": "Active (ANC)",
+      "Battery": "24 hours",
+      "Connectivity": "Bluetooth 5.1",
+      "Charging": "USB-C",
+      "Weight": "240g"
+    }
+  },
+  {
+    "id": 34,
+    "name": "JBL Tune 760NC",
+    "price": 8000,
+    "discount": 10,
+    "category": "headphone",
+    "brand": "JBL",
+    "image": "/images/headphones/HeadPhone4.png",
+    "description": "JBL Tune 760NC offers powerful bass...",
+    "tags": ["headphone", "jbl", "budget"],
+    "specs": {
+      "Type": "Over-Ear Wireless",
+      "Noise Cancellation": "ANC",
+      "Battery": "35 hours",
+      "Connectivity": "Bluetooth 5.0",
+      "Charging": "USB-C",
+      "Weight": "220g"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Boat Rockerz 450",
+    "price": 2000,
+    "discount": 10,
+    "category": "headphone",
+    "brand": "Boat",
+    "image": "/images/headphones/HeadPhone5.png",
+    "description": "Boat Rockerz 450 is a budget-friendly wireless headphone...",
+    "tags": ["headphone", "boat", "budget"],
+    "specs": {
+      "Type": "On-Ear Wireless",
+      "Noise Cancellation": "No",
+      "Battery": "15 hours",
+      "Connectivity": "Bluetooth 4.2",
+      "Charging": "Micro USB",
+      "Weight": "170g"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Noise Two Wireless",
+    "price": 1800,
+    "discount": 5,
+    "category": "headphone",
+    "brand": "Noise",
+    "image": "/images/headphones/HeadPhone6.png",
+    "description": "Noise Two Wireless headphones provide affordable audio...",
+    "tags": ["headphone", "noise", "budget"],
+    "specs": {
+      "Type": "On-Ear Wireless",
+      "Noise Cancellation": "No",
+      "Battery": "20 hours",
+      "Connectivity": "Bluetooth 5.0",
+      "Charging": "USB-C",
+      "Weight": "180g"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Realme Buds Wireless",
+    "price": 2500,
+    "discount": 10,
+    "category": "headphone",
+    "brand": "Realme",
+    "image": "/images/headphones/HeadPhone7.png",
+    "description": "Realme Buds Wireless offers a comfortable neckband design...",
+    "tags": ["headphone", "realme", "wireless"],
+    "specs": {
+      "Type": "Neckband",
+      "Noise Cancellation": "Passive",
+      "Battery": "17 hours",
+      "Connectivity": "Bluetooth 5.0",
+      "Charging": "USB-C",
+      "Weight": "30g"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Sennheiser HD 450BT",
+    "price": 12000,
+    "discount": 10,
+    "category": "headphone",
+    "brand": "Sennheiser",
+    "image": "/images/headphones/HeadPhone8.png",
+    "description": "Sennheiser HD 450BT delivers balanced audio performance...",
+    "tags": ["headphone", "sennheiser", "premium"],
+    "specs": {
+      "Type": "Over-Ear Wireless",
+      "Noise Cancellation": "ANC",
+      "Battery": "30 hours",
+      "Connectivity": "Bluetooth 5.0",
+      "Charging": "USB-C",
+      "Weight": "238g"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Apple AirPods Max",
+    "price": 60000,
+    "discount": 10,
+    "category": "headphone",
+    "brand": "Apple",
+    "image": "/images/headphones/HeadPhone9.png",
+    "description": "Apple AirPods Max offers a luxury listening experience...",
+    "tags": ["headphone", "apple", "premium"],
+    "specs": {
+      "Type": "Over-Ear Wireless",
+      "Noise Cancellation": "ANC + Transparency",
+      "Battery": "20 hours",
+      "Connectivity": "Bluetooth",
+      "Charging": "Lightning",
+      "Weight": "385g"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Skullcandy Crusher Evo",
+    "price": 15000,
+    "discount": 15,
+    "category": "headphone",
+    "brand": "Skullcandy",
+    "image": "/images/headphones/HeadPhone10.png",
+    "description": "Skullcandy Crusher Evo is known for its powerful bass...",
+    "tags": ["headphone", "skullcandy", "bass"],
+    "specs": {
+      "Type": "Over-Ear Wireless",
+      "Noise Cancellation": "No",
+      "Battery": "40 hours",
+      "Connectivity": "Bluetooth 5.0",
+      "Charging": "USB-C",
+      "Weight": "312g"
+    }
+  },
+
+  {
+    "id": 41,
+    "name": "Samsung 55\" Smart TV",
+    "price": 60000,
+    "discount": 10,
+    "category": "tv",
+    "brand": "Samsung",
+    "image": "/images/tv/TV1.png",
+    "description": "Samsung 55-inch Smart TV delivers stunning 4K resolution...",
+    "tags": ["tv", "smart tv", "samsung", "4k"],
+    "specs": {
+      "Display": "55 inch 4K UHD",
+      "Panel": "LED",
+      "Resolution": "3840x2160",
+      "Smart OS": "Tizen",
+      "Audio": "20W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Samsung 65\" QLED TV",
+    "price": 90000,
+    "discount": 20,
+    "category": "tv",
+    "brand": "Samsung",
+    "image": "/images/tv/TV2.jpg",
+    "description": "Samsung 65-inch QLED TV offers brilliant picture quality...",
+    "tags": ["tv", "qled", "samsung", "4k"],
+    "specs": {
+      "Display": "65 inch 4K UHD",
+      "Panel": "QLED",
+      "Resolution": "3840x2160",
+      "Smart OS": "Tizen",
+      "Audio": "30W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 43,
+    "name": "LG 55\" OLED TV",
+    "price": 120000,
+    "discount": 20,
+    "category": "tv",
+    "brand": "LG",
+    "image": "/images/tv/TV3.png",
+    "description": "LG 55-inch OLED TV delivers exceptional picture quality...",
+    "tags": ["tv", "oled", "lg", "premium"],
+    "specs": {
+      "Display": "55 inch 4K UHD",
+      "Panel": "OLED",
+      "Resolution": "3840x2160",
+      "Smart OS": "webOS",
+      "Audio": "40W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 44,
+    "name": "LG 43\" LED TV",
+    "price": 40000,
+    "discount": 10,
+    "category": "tv",
+    "brand": "LG",
+    "image": "/images/tv/TV4.png",
+    "description": "LG 43-inch LED TV is a compact and affordable smart TV...",
+    "tags": ["tv", "led", "lg"],
+    "specs": {
+      "Display": "43 inch Full HD",
+      "Panel": "LED",
+      "Resolution": "1920x1080",
+      "Smart OS": "webOS",
+      "Audio": "20W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Sony Bravia 55\"",
+    "price": 85000,
+    "category": "tv",
+    "brand": "Sony",
+    "image": "/images/tv/TV5.png",
+    "description": "Sony Bravia 55-inch TV offers superior picture clarity...",
+    "tags": ["tv", "sony", "bravia"],
+    "specs": {
+      "Display": "55 inch 4K UHD",
+      "Panel": "LED",
+      "Resolution": "3840x2160",
+      "Smart OS": "Google TV",
+      "Audio": "30W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Sony Bravia 65\"",
+    "price": 130000,
+    "category": "tv",
+    "brand": "Sony",
+    "image": "/images/tv/TV6.png",
+    "description": "Sony Bravia 65-inch TV is a premium large-screen television...",
+    "tags": ["tv", "sony", "bravia", "premium"],
+    "specs": {
+      "Display": "65 inch 4K UHD",
+      "Panel": "LED",
+      "Resolution": "3840x2160",
+      "Smart OS": "Google TV",
+      "Audio": "40W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 47,
+    "name": "OnePlus 50\" TV",
+    "price": 45000,
+    "category": "tv",
+    "brand": "OnePlus",
+    "image": "/images/tv/TV7.png",
+    "description": "OnePlus 50-inch Smart TV offers smooth performance...",
+    "tags": ["tv", "oneplus", "smart tv"],
+    "specs": {
+      "Display": "50 inch 4K UHD",
+      "Panel": "LED",
+      "Resolution": "3840x2160",
+      "Smart OS": "Android TV",
+      "Audio": "24W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Mi 55\" Smart TV",
+    "price": 38000,
+    "category": "tv",
+    "brand": "Xiaomi",
+    "image": "/images/tv/TV8.png",
+    "description": "Mi 55-inch Smart TV provides great value...",
+    "tags": ["tv", "xiaomi", "budget", "smart tv"],
+    "specs": {
+      "Display": "55 inch 4K UHD",
+      "Panel": "LED",
+      "Resolution": "3840x2160",
+      "Smart OS": "Android TV",
+      "Audio": "20W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Realme 43\" TV",
+    "price": 30000,
+    "category": "tv",
+    "brand": "Realme",
+    "image": "/images/tv/TV9.png",
+    "description": "Realme 43-inch TV is an affordable smart TV...",
+    "tags": ["tv", "realme", "budget"],
+    "specs": {
+      "Display": "43 inch Full HD",
+      "Panel": "LED",
+      "Resolution": "1920x1080",
+      "Smart OS": "Android TV",
+      "Audio": "20W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  },
+  {
+    "id": 50,
+    "name": "TCL 50\" 4K TV",
+    "price": 35000,
+    "category": "tv",
+    "brand": "TCL",
+    "image": "/images/tv/TV10.png",
+    "description": "TCL 50-inch 4K TV offers sharp visuals...",
+    "tags": ["tv", "tcl", "4k", "budget"],
+    "specs": {
+      "Display": "50 inch 4K UHD",
+      "Panel": "LED",
+      "Resolution": "3840x2160",
+      "Smart OS": "Google TV",
+      "Audio": "24W",
+      "Connectivity": "WiFi, HDMI, USB"
+    }
+  }
+]

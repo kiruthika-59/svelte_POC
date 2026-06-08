@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "userId": 1775412253995,
+    "name": "iPhone 14",
+    "price": 80000,
+    "image": "/images/Phone1.jpg",
+    "quantity": 1
+  },
+  {
+    "id": 21,
+    "userId": 1775412253995,
+    "name": "Apple Watch Series 8",
+    "price": 45000,
+    "image": "/images/watch/Watch1.png",
+    "quantity": 1
+  },
+  {
+    "id": 4,
+    "name": "Galaxy A54",
+    "price": 35000,
+    "userId": 1775412253995,
+    "quantity": 1,
+    "image": "/images/Phone4.png",
+    "inStock": true
+  },
+  {
+    "id": 32,
+    "userId": 1775408335892,
+    "name": "Sony WH-1000XM4",
+    "price": 25000,
+    "image": "/images/headphones/HeadPhone2.png",
+    "quantity": 1
+  },
+  {
+    "id": 31,
+    "userId": 1776313318898,
+    "name": "Sony WH-1000XM5",
+    "price": 30000,
+    "image": "/images/headphones/HeadPhone1.png",
+    "quantity": 1
+  },
+  {
+    "id": 11,
+    "userId": 1776313318898,
+    "name": "Dell Inspiron 15",
+    "price": 65000,
+    "image": "/images/Lap/Laptop1.png",
+    "quantity": 1
+  }
+]
