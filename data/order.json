@@ -658,5 +658,39 @@
       }
     ],
     "total": 45000
+  },
+  {
+    "id": 1781590219379,
+    "userId": 1781590023325,
+    "userName": "priya",
+    "email": "priya123@gmail.com",
+    "phone": "7878676765",
+    "address": "Neyveli ",
+    "productId": 12,
+    "name": "Dell XPS 13",
+    "price": 120000,
+    "image": "/images/Lap/Laptop2.png",
+    "quantity": 1,
+    "date": "2026-06-16T06:10:19.379Z",
+    "items": [
+      {
+        "id": 12,
+        "name": "Dell XPS 13",
+        "price": 120000,
+        "userId": 1781590023325,
+        "quantity": 1,
+        "image": "/images/Lap/Laptop2.png",
+        "inStock": true
+      },
+      {
+        "id": 21,
+        "userId": 1781590023325,
+        "name": "Apple Watch Series 8",
+        "price": 45000,
+        "image": "/images/watch/Watch1.png",
+        "quantity": 1
+      }
+    ],
+    "total": 165000
   }
 ]
