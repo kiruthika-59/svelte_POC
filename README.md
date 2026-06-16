@@ -120,39 +120,75 @@ The application follows a **component-driven architecture**, **dynamic route han
 src
 ├── lib
 │   ├── assets
-│   │   └── images
+│   │   └── favicon.svg
 │   │
-│   └── components
-│       ├── Button.svelte
-│       ├── LoginPopup.svelte
-│       └── Reusable UI Components
+│   ├── components
+│   │   ├── Button.svelte
+│   │   ├── LoginPopup.svelte
+│   │   ├── Banner.svelte
+│   │   ├── CategoryScroll.svelte
+│   │   ├── Footer.svelte
+│   │   └── Navbar.svelte
+│   ├── auth.ts
+│   └── db.ts
 │
 ├── routes
 │   ├── api
 │   │   ├── cart
+│   │   │   └── +server.ts
 │   │   ├── login
+│   │   │   └── +server.ts
 │   │   ├── order
+│   │   │   └── +server.ts
 │   │   ├── products
+│   │   │   └── +server.ts
 │   │   ├── review
+│   │   │   └── +server.ts
 │   │   ├── signup
+│   │   │   └── +server.ts
 │   │   ├── users
+│   │   │   └── +server.ts
 │   │   └── wishlist
+│   │       └── +server.ts
 │   │
 │   ├── cart
+│   │   ├── +page.svelte
+│   │   └── +page.ts
 │   ├── cart-summary
+│   │   ├── +page.svelte
+│   │   └── +page.ts
 │   ├── home
+│   │   ├── +page.svelte
+│   │   └── +page.ts
 │   ├── order-success
+│   │   ├── +page.svelte
+│   │   └── +page.ts
 │   ├── products
 │   │   └── [category]
 │   │       └── [product]
+│   │           └── +page.svelte
 │   │
 │   ├── profile
+│   │   ├── +page.svelte
+│   │   └── +page.ts
 │   ├── review
+│   │   ├── +page.svelte
 │   ├── search
+│   │   ├── +page.svelte
+│   │   └── +page.ts
 │   ├── signup
-│   └── wishlist
-│
+│   │   ├── +page.svelte
+│   │   └── +page.ts
+│   ├── wishlist
+│   │   ├── +page.svelte
+│   │   └── +page.ts
+│   ├── +page.svelte
+│   └── +layout.svelte
 └── utils
+    ├── helperFunc.ts
+    └── index.ts
+
+
 ````
 
 ---
@@ -260,8 +296,6 @@ The application supports a complete purchase experience.
 <img width="1908" height="907" alt="order_summary" src="https://github.com/user-attachments/assets/fbb21dce-e52a-4b9f-8d9d-a51367c4fac8" />
 
 <img width="1901" height="937" alt="success" src="https://github.com/user-attachments/assets/11c6c8db-5433-4d50-bdf6-95fda6ac6290" />
-
-
 
 ---
 
