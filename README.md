@@ -1,4 +1,4 @@
-````md
+
 #  E-Commerce App
 
 A modern and responsive **E-Commerce Web Application** built using **Svelte 5**, **SvelteKit**, and **TypeScript**, designed to simulate a real-world online shopping experience.
@@ -70,22 +70,12 @@ The application follows a **component-driven architecture**, **dynamic route han
 - User Signup
 - User Login
 - Session-aware workflows
-- Protected shopping actions
+- Protected shopping actions-if the user is not logged in they can't wishlist/cart any product.
 
 #### Signup Validation
 
 - Required field validation
-- Email validation
-- Phone number validation
-- Password strength validation
-
-#### Password Rules
-
-- Minimum 8 characters
-- One uppercase letter
-- One lowercase letter
-- One numeric value
-- One special character
+- Email,Phone number,Password validation
 
 ###  Customer Interaction
 
@@ -237,34 +227,41 @@ The application supports a complete purchase experience.
 ##  Screenshots
 
 ### Home Page
+<img width="1877" height="994" alt="homePage" src="https://github.com/user-attachments/assets/248cf6b0-9ed6-4416-8b8e-52b0ecc1fea4" />
 
-```md
-![Home](./screenshots/home.png)
-```
-
-### Product Details
-
-```md
-![Product Details](./screenshots/product-details.png)
-```
-
-### Cart Summary
-
-```md
-![Cart Summary](./screenshots/cart-summary.png)
-```
-
-### Wishlist
-
-```md
-![Wishlist](./screenshots/wishlist.png)
-```
+<img width="1846" height="988" alt="ExploreProduct" src="https://github.com/user-attachments/assets/e99cfe79-ff11-4b24-b4a0-e4a9d6f8c236" />
 
 ### Signup Page
 
-```md
-![Signup](./screenshots/signup.png)
-```
+<img width="1845" height="991" alt="login" src="https://github.com/user-attachments/assets/64f9f4b0-91c3-43be-a2bf-c3809447c263" />
+
+### Dynamic Product Category(Filter | Sorting)
+
+<img width="1879" height="1005" alt="product" src="https://github.com/user-attachments/assets/e2be7251-9e61-4756-a8b9-692923c3e7d3" />
+
+### View Product
+
+<img width="1884" height="1000" alt="product-detail" src="https://github.com/user-attachments/assets/09c5254e-0c8d-4054-9836-827b025dfe30" />
+
+### Review Section
+
+<img width="1852" height="929" alt="review" src="https://github.com/user-attachments/assets/dcc115a7-5523-4de4-be43-52d12e15f1c7" />
+
+### Cart Summary
+
+<img width="1867" height="993" alt="cart" src="https://github.com/user-attachments/assets/b870c893-8691-4bf4-840b-ad9bcd88eb75" />
+
+### Wishlist
+
+<img width="1888" height="998" alt="wishlist" src="https://github.com/user-attachments/assets/6e035f58-16c9-42d5-8644-f9f7d79bccda" />
+
+### Order Summary n Success Page
+
+<img width="1908" height="907" alt="order_summary" src="https://github.com/user-attachments/assets/fbb21dce-e52a-4b9f-8d9d-a51367c4fac8" />
+
+<img width="1901" height="937" alt="success" src="https://github.com/user-attachments/assets/11c6c8db-5433-4d50-bdf6-95fda6ac6290" />
+
+
 
 ---
 
